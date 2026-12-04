@@ -9,7 +9,7 @@
 
 Summary:	Telegram is a new era of messaging
 Name:		telegram-desktop
-Version:    7.4.7
+Version:    7.5.0
 Release: 1%{?dist}
 
 Group:		Applications/Internet
@@ -89,6 +89,15 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/appdata/%{name}.ap
 %{_datadir}/appdata/%{name}.appdata.xml
 
 %changelog
+* Fri Dec 04 2026 Danila Vershinin <info@getpagespeed.com> - 7.5.0-1
+- Added support for reading posts from channels in News.
+- Introduced voice message dictation feature.
+- Enabled staking Grams in the Money section.
+- HTML profile pages for bots are now available.
+- App sound can be shared during one-to-one screen shares.
+- Numerous crash fixes and general bug improvements.
+
+
 * Fri Nov 27 2026 Danila Vershinin <info@getpagespeed.com> - 7.4.7-1
 - Add music feature to stories.
 - Cancel story uploads directly from stories list.
