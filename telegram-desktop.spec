@@ -9,7 +9,7 @@
 
 Summary:	Telegram is a new era of messaging
 Name:		telegram-desktop
-Version:    7.5.1
+Version:    7.5.2
 Release: 1%{?dist}
 
 Group:		Applications/Internet
@@ -89,6 +89,13 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/appdata/%{name}.ap
 %{_datadir}/appdata/%{name}.appdata.xml
 
 %changelog
+* Wed Dec 09 2026 Danila Vershinin <info@getpagespeed.com> - 7.5.2-1
+- Added folder-based organization for News channels.
+- Introduced automatic translation for For You posts.
+- News can now be opened in a separate window.
+- Implemented various crash fixes and bug improvements.
+
+
 * Sat Dec 05 2026 Danila Vershinin <info@getpagespeed.com> - 7.5.1-1
 - Add volume slider to call audio menu.
 - Fix launching issues on Windows 7.
