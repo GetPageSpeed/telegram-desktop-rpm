@@ -1,0 +1,3 @@
+# Upstream Linux binary requires GLIBC_2.28. Amazon Linux 2 ships 2.26.
+exclude:
+  - amzn2

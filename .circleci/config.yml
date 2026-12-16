@@ -274,33 +274,6 @@ workflows:
             - main
         requires:
         - build-fc44-x86_64
-  build-deploy-amzn2-x86_64:
-    jobs:
-    - build:
-        name: build-amzn2-x86_64
-        context: build-deps
-        dist: amzn2
-        filters:
-          branches:
-            only:
-            - main
-            - master
-            - stable
-            - main
-    - deploy:
-        name: deploy-amzn2-x86_64
-        context: deploy
-        dist: amzn2
-        arch: x86_64
-        filters:
-          branches:
-            only:
-            - main
-            - master
-            - stable
-            - main
-        requires:
-        - build-amzn2-x86_64
   build-deploy-amzn2023-x86_64:
     jobs:
     - build:
