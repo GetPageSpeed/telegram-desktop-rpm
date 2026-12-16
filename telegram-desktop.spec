@@ -9,7 +9,7 @@
 
 Summary:	Telegram is a new era of messaging
 Name:		telegram-desktop
-Version:    7.5.2
+Version:    7.5.3
 Release: 1%{?dist}
 
 Group:		Applications/Internet
@@ -89,6 +89,12 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/appdata/%{name}.ap
 %{_datadir}/appdata/%{name}.appdata.xml
 
 %changelog
+* Wed Dec 16 2026 Danila Vershinin <info@getpagespeed.com> - 7.5.3-1
+- Added on-chain gift crafting from the craft list.
+- Improved voice message recording without muted starts.
+- Fixed multiple crashes and various bugs.
+
+
 * Wed Dec 09 2026 Danila Vershinin <info@getpagespeed.com> - 7.5.2-1
 - Added folder-based organization for News channels.
 - Introduced automatic translation for For You posts.
