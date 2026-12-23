@@ -9,7 +9,7 @@
 
 Summary:	Telegram is a new era of messaging
 Name:		telegram-desktop
-Version:    7.5.3
+Version:    7.5.4
 Release: 1%{?dist}
 
 Group:		Applications/Internet
@@ -89,6 +89,16 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/appdata/%{name}.ap
 %{_datadir}/appdata/%{name}.appdata.xml
 
 %changelog
+* Wed Dec 23 2026 Danila Vershinin <info@getpagespeed.com> - 7.5.4-1
+- Archive, mute, or delete multiple chats at once.
+- Export chat history from forums or topics.
+- Pause animated profile pictures in Power Usage settings.
+- Confirmation prompt for making public channels private.
+- Faster reconnection after sleep or network changes.
+- Fix for missing messages during chat list loading.
+- Numerous crash fixes and general bug improvements.
+
+
 * Wed Dec 16 2026 Danila Vershinin <info@getpagespeed.com> - 7.5.3-1
 - Added on-chain gift crafting from the craft list.
 - Improved voice message recording without muted starts.
