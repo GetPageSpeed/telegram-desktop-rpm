@@ -9,7 +9,7 @@
 
 Summary:	Telegram is a new era of messaging
 Name:		telegram-desktop
-Version:    7.5.4
+Version:    7.6.0
 Release: 1%{?dist}
 
 Group:		Applications/Internet
@@ -89,6 +89,16 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/appdata/%{name}.ap
 %{_datadir}/appdata/%{name}.appdata.xml
 
 %changelog
+* Wed Dec 30 2026 Danila Vershinin <info@getpagespeed.com> - 7.6.0-1
+- Undo deletion of chats, messages, and other actions.
+- New Plain style for chat display in settings.
+- Record video messages in various shapes with Premium.
+- Link collectible usernames to profiles and channels.
+- Connect AI provider keys to AI agent bots.
+- Export chat data with customizable date ranges.
+- Enhanced call controls with microphone and camera shortcuts.
+
+
 * Wed Dec 23 2026 Danila Vershinin <info@getpagespeed.com> - 7.5.4-1
 - Archive, mute, or delete multiple chats at once.
 - Export chat history from forums or topics.
